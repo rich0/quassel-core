@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG QUASSEL_APK_VERSION=0.14.0-r17
 ARG VERSION=0.14.0
